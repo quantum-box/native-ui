@@ -210,7 +210,8 @@ function DetailSheet({
 					) : null}
 					{actions ? <div className='min-w-0'>{actions}</div> : null}
 				</SheetHeader>
-				<SheetBody>{children}</SheetBody>
+				{/* 本文も見出しと同じ左右の余白を取る。中身は余白を付けずに渡す。 */}
+				<SheetBody className='px-4 py-4'>{children}</SheetBody>
 			</SheetContent>
 		</Sheet>
 	)

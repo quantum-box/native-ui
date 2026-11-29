@@ -330,6 +330,17 @@ describe('DetailSheet', () => {
 		expect(document.activeElement).not.toBe(corner)
 	})
 
+	it('本文に見出しと同じ左右の余白を取る', async () => {
+		await render(
+			<DetailSheet open onClose={() => {}} title='詳細'>
+				<p data-body>中身</p>
+			</DetailSheet>,
+		)
+		const body = document.querySelector('[data-body]')?.parentElement
+		expect(body?.className).toContain('px-4')
+		expect(body?.className).toContain('overflow-y-auto')
+	})
+
 	it('open で出て、Esc で onClose を呼ぶ', async () => {
 		const onClose = vi.fn()
 		await render(
