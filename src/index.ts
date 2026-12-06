@@ -429,6 +429,12 @@ export {
 	InputGroupText,
 	InputGroupTextarea,
 } from './components/inputs/input-group'
+export {
+	SecretInput,
+	type SecretInputLabels,
+	type SecretInputProps,
+	normalizeSecret,
+} from './components/inputs/secret-input'
 export { Kbd, type KbdProps } from './components/basics/kbd'
 export { Label } from './components/basics/label'
 export {

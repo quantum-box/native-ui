@@ -68,6 +68,8 @@ describe('public API', () => {
 		'InputGroupText',
 		'InputGroupInput',
 		'InputGroupTextarea',
+		'SecretInput',
+		'normalizeSecret',
 		'StreamingText',
 		'ThinkingBlock',
 		'ThinkingIndicator',
